@@ -1,0 +1,567 @@
+[
+ {
+  "name": "Radio Nationale",
+  "streamUrl": "https://cdnamd-hls-globecast.akamaized.net/live/ramdisk/radio_idaa_watanya/hls_snrt_radio/index.m3u8",
+  "website": "https://www.snrt.ma/fr/alidaa-alwatania",
+  "logo": "",
+  "bitrate": 0,
+  "codec": "AAC",
+  "language": "arabic",
+  "country": "Morocco",
+  "category": "الشركة الوطنية (SNRT)",
+  "order": 1,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://cdnamd-hls-globecast.akamaized.net/live/ramdisk/radio_idaa_watanya/hls_snrt_radio/index.m3u8": 0
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Chaine Inter",
+  "streamUrl": "https://cdnamd-hls-globecast.akamaized.net/live/ramdisk/radio_chaine_inter/hls_snrt_radio/index.m3u8",
+  "website": "https://www.snrt.ma/fr/chaine-inter",
+  "logo": "",
+  "bitrate": 0,
+  "codec": "AAC",
+  "language": "french",
+  "country": "Morocco",
+  "category": "الشركة الوطنية (SNRT)",
+  "order": 2,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://cdnamd-hls-globecast.akamaized.net/live/ramdisk/radio_chaine_inter/hls_snrt_radio/index.m3u8": 0
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Radio Amazigh",
+  "streamUrl": "https://cdnamd-hls-globecast.akamaized.net/live/ramdisk/radio_amazigh/hls_snrt_radio/index.m3u8",
+  "website": "https://www.snrt.ma/fr/alidaa-alamazighia",
+  "logo": "",
+  "bitrate": 0,
+  "codec": "AAC",
+  "language": "tamazight",
+  "country": "Morocco",
+  "category": "الشركة الوطنية (SNRT)",
+  "order": 3,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://cdnamd-hls-globecast.akamaized.net/live/ramdisk/radio_amazigh/hls_snrt_radio/index.m3u8": 0
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Radio Mohammed VI du Saint Coran",
+  "streamUrl": "https://cdnamd-hls-globecast.akamaized.net/live/ramdisk/radio_mohammed_6/hls_snrt_radio/index.m3u8",
+  "website": "https://www.snrt.ma/fr/idaat-mohammed-assadiss",
+  "logo": "",
+  "bitrate": 0,
+  "codec": "AAC",
+  "language": "arabic",
+  "country": "Morocco",
+  "category": "الشركة الوطنية (SNRT)",
+  "order": 4,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://cdnamd-hls-globecast.akamaized.net/live/ramdisk/radio_mohammed_6/hls_snrt_radio/index.m3u8": 0
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Hit Radio",
+  "streamUrl": "https://hitradio-maroc.ice.infomaniak.ch/hitradio-maroc-128.mp3",
+  "website": "https://www.hitradio.ma",
+  "logo": "https://www.appsavvy.ca/radio/ma/logos/hit-radio.png",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "arabic",
+  "country": "Morocco",
+  "category": "أغاني وطنية",
+  "order": 5,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://hitradio-maroc.ice.infomaniak.ch/hitradio-maroc-128.mp3": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Chada FM",
+  "streamUrl": "https://stream.bodkas.com/playlist?id=chadafmradio",
+  "website": "https://www.chadafm.net",
+  "logo": "",
+  "bitrate": 139,
+  "codec": "AAC",
+  "language": "arabic",
+  "country": "Morocco",
+  "category": "أغاني وطنية",
+  "order": 6,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.bodkas.com/playlist?id=chadafmradio": 139
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Atlantic Radio",
+  "streamUrl": "https://atlantic-sonic.nindohost.net:9300/stream",
+  "website": "https://www.atlanticradio.ma",
+  "logo": "",
+  "bitrate": 64,
+  "codec": "MP3",
+  "language": "french",
+  "country": "Morocco",
+  "category": "أغاني وطنية",
+  "order": 7,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://atlantic-sonic.nindohost.net:9300/stream": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "MFM Radio",
+  "streamUrl": "https://a5.asurahosting.com:7980/radio.mp3",
+  "website": "https://www.mfmradio.ma",
+  "logo": "",
+  "bitrate": 256,
+  "codec": "MP3",
+  "language": "arabic",
+  "country": "Morocco",
+  "category": "أغاني وطنية",
+  "order": 8,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://a5.asurahosting.com:7980/radio.mp3": 256
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Cap Radio",
+  "streamUrl": "https://listen.radioking.com/radio/710810/stream/776366",
+  "website": "https://www.capradio.ma",
+  "logo": "https://www.appsavvy.ca/radio/ma/logos/cap-radio.png",
+  "bitrate": 192,
+  "codec": "MP3",
+  "language": "arabic",
+  "country": "Morocco",
+  "category": "أغاني وطنية",
+  "order": 9,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://listen.radioking.com/radio/710810/stream/776366": 192
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Radio 2M",
+  "streamUrl": "https://cdn-globecast.akamaized.net/live/eds/radio_2m/radio_hls_ts_hy217612tge1f21j83/radio_2m.m3u8",
+  "website": "https://www.radio2m.ma",
+  "logo": "https://www.appsavvy.ca/radio/ma/logos/radio-2m.png",
+  "bitrate": 133,
+  "codec": "AAC",
+  "language": "arabic",
+  "country": "Morocco",
+  "category": "أغاني وطنية",
+  "order": 10,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://cdn-globecast.akamaized.net/live/eds/radio_2m/radio_hls_ts_hy217612tge1f21j83/radio_2m.m3u8": 133
+  },
+  "mirrorBitrates": [],
+  "headers": {
+   "Referer": "http://www.radio2m.ma/"
+  }
+ },
+ {
+  "name": "Medi 1 Radio",
+  "streamUrl": "https://cdn.live.easybroadcast.io/live/83_medi1radio-maghreb_8s9i4bn/playlist.m3u8",
+  "website": "https://www.medi1radio.com",
+  "logo": "",
+  "bitrate": 190,
+  "codec": "AAC",
+  "language": "arabic",
+  "country": "Morocco",
+  "category": "أخبار وحديث",
+  "order": 11,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://cdn.live.easybroadcast.io/live/83_medi1radio-maghreb_8s9i4bn/playlist.m3u8": 190
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Med Radio",
+  "streamUrl": "http://medradio.ice.infomaniak.ch/medradio-128.mp3",
+  "website": "https://www.medradio.ma",
+  "logo": "https://www.appsavvy.ca/radio/ma/logos/med-radio.png",
+  "bitrate": 96,
+  "codec": "MP3",
+  "language": "arabic",
+  "country": "Morocco",
+  "category": "أخبار وحديث",
+  "order": 12,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://medradio.ice.infomaniak.ch/medradio-128.mp3": 96
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Radio Aswat",
+  "streamUrl": "https://broadcast.ice.infomaniak.ch/aswat-high.mp3",
+  "website": "https://www.radioaswat.ma",
+  "logo": "https://www.appsavvy.ca/radio/ma/logos/radio-aswat.png",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "arabic",
+  "country": "Morocco",
+  "category": "أخبار وحديث",
+  "order": 13,
+  "active": true,
+  "mirrors": [
+   "https://aswat.ice.infomaniak.ch/aswat-high.mp3"
+  ],
+  "urlBitrates": {
+   "https://broadcast.ice.infomaniak.ch/aswat-high.mp3": 128
+  },
+  "mirrorBitrates": [
+   128
+  ]
+ },
+ {
+  "name": "Radio Plus Marrakech",
+  "streamUrl": "https://cast5.my-control-panel.com/proxy/marrakec/stream",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "arabic",
+  "country": "Morocco",
+  "category": "أخبار وحديث",
+  "order": 14,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://cast5.my-control-panel.com/proxy/marrakec/stream": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "U Radio",
+  "streamUrl": "https://uradio-aac.ice.infomaniak.ch/uradio.aac",
+  "website": "https://www.uradio.ma",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "AAC",
+  "language": "french",
+  "country": "Morocco",
+  "category": "موسيقى وشباب",
+  "order": 15,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://uradio-aac.ice.infomaniak.ch/uradio.aac": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Skyrock Casablanca",
+  "streamUrl": "https://icecast.skyrock.net/s/casa_aac_64k",
+  "website": "https://skyrock.fm",
+  "logo": "",
+  "bitrate": 127,
+  "codec": "AAC",
+  "language": "french",
+  "country": "Morocco",
+  "category": "موسيقى وشباب",
+  "order": 16,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://icecast.skyrock.net/s/casa_aac_64k": 127
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Medi1 Hits",
+  "streamUrl": "https://cdn.live.easybroadcast.io/medi1radio/Hits",
+  "website": "https://www.medi1radio.com",
+  "logo": "",
+  "bitrate": 190,
+  "codec": "MP3",
+  "language": "arabic",
+  "country": "Morocco",
+  "category": "موسيقى وشباب",
+  "order": 17,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://cdn.live.easybroadcast.io/medi1radio/Hits": 190
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Medi1 Tarab",
+  "streamUrl": "https://cdn.live.easybroadcast.io/medi1radio/Tarab",
+  "website": "https://www.medi1radio.com",
+  "logo": "",
+  "bitrate": 169,
+  "codec": "MP3",
+  "language": "arabic",
+  "country": "Morocco",
+  "category": "موسيقى وشباب",
+  "order": 18,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://cdn.live.easybroadcast.io/medi1radio/Tarab": 169
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Yabiladi Radio",
+  "streamUrl": "https://radio.yabiladi.com:8002/;stream.mp3",
+  "website": "https://www.yabiladi.com",
+  "logo": "https://www.appsavvy.ca/radio/ma/logos/yabiladi.png",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "arabic",
+  "country": "Morocco",
+  "category": "موسيقى وشباب",
+  "order": 19,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://radio.yabiladi.com:8002/;stream.mp3": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Yabiladi Chaabi",
+  "streamUrl": "https://radio.yabiladi.com:8102/;stream.mp3",
+  "website": "https://www.yabiladi.com",
+  "logo": "https://www.appsavvy.ca/radio/ma/logos/yabiladi.png",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "arabic",
+  "country": "Morocco",
+  "category": "موسيقى وشباب",
+  "order": 20,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://radio.yabiladi.com:8102/;stream.mp3": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Only Rai",
+  "streamUrl": "http://onlyrai.ice.infomaniak.ch/onlyrai-high.mp3",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "arabic",
+  "country": "Morocco",
+  "category": "موسيقى وشباب",
+  "order": 21,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://onlyrai.ice.infomaniak.ch/onlyrai-high.mp3": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Beldi FM",
+  "streamUrl": "http://beldifm.hf.ma/radio/8000/radio.mp3",
+  "website": "http://beldifm.hf.ma",
+  "logo": "",
+  "bitrate": 64,
+  "codec": "MP3",
+  "language": "arabic",
+  "country": "Morocco",
+  "category": "موسيقى وشباب",
+  "order": 22,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://beldifm.hf.ma/radio/8000/radio.mp3": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Ness Radio",
+  "streamUrl": "https://radio.nessradio.net:8212/nessradio-hd",
+  "website": "https://radio.nessradio.net",
+  "logo": "https://www.appsavvy.ca/radio/ma/logos/ness-radio.png",
+  "bitrate": 256,
+  "codec": "MP3",
+  "language": "french",
+  "country": "Morocco",
+  "category": "موسيقى وشباب",
+  "order": 23,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://radio.nessradio.net:8212/nessradio-hd": 256
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "R212 Radio",
+  "streamUrl": "https://listen.radioking.com/radio/330070/stream/390475",
+  "website": "",
+  "logo": "",
+  "bitrate": 192,
+  "codec": "MP3",
+  "language": "arabic",
+  "country": "Morocco",
+  "category": "موسيقى وشباب",
+  "order": 24,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://listen.radioking.com/radio/330070/stream/390475": 192
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Zine Bladi",
+  "streamUrl": "https://asmaki.ma:8000/radio.mp3",
+  "website": "",
+  "logo": "",
+  "bitrate": 95,
+  "codec": "AAC",
+  "language": "arabic",
+  "country": "Morocco",
+  "category": "موسيقى وشباب",
+  "order": 25,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://asmaki.ma:8000/radio.mp3": 95
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Radio Azawan",
+  "streamUrl": "https://az-maroc.ice.infomaniak.ch/az-maroc-128.mp3",
+  "website": "",
+  "logo": "",
+  "bitrate": 192,
+  "codec": "MP3",
+  "language": "tamazight",
+  "country": "Morocco",
+  "category": "موسيقى وشباب",
+  "order": 26,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://az-maroc.ice.infomaniak.ch/az-maroc-128.mp3": 192
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "U Dance",
+  "streamUrl": "https://udance.ice.infomaniak.ch/udance-128.aac",
+  "website": "https://www.uradio.ma",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "AAC",
+  "language": "french",
+  "country": "Morocco",
+  "category": "موسيقى وشباب",
+  "order": 27,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://udance.ice.infomaniak.ch/udance-128.aac": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Medina FM Amazigh",
+  "streamUrl": "https://medinaamazigh.ice.infomaniak.ch/medinaamazigh-128.mp3",
+  "website": "https://www.medinafm.ma",
+  "logo": "https://www.appsavvy.ca/radio/ma/logos/medina-fm.png",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "tamazight",
+  "country": "Morocco",
+  "category": "جهوية",
+  "order": 28,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://medinaamazigh.ice.infomaniak.ch/medinaamazigh-128.mp3": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Yabiladi Azawan",
+  "streamUrl": "https://radio.yabiladi.com:9002/;stream.mp3",
+  "website": "https://www.yabiladi.com",
+  "logo": "https://www.appsavvy.ca/radio/ma/logos/yabiladi.png",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "tamazight",
+  "country": "Morocco",
+  "category": "جهوية",
+  "order": 29,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://radio.yabiladi.com:9002/;stream.mp3": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Radio Mars",
+  "streamUrl": "https://radiomars.ice.infomaniak.ch/radiomars-128.mp3",
+  "website": "https://www.radiomars.ma",
+  "logo": "https://www.appsavvy.ca/radio/ma/logos/radio-mars.png",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "arabic",
+  "country": "Morocco",
+  "category": "رياضة",
+  "order": 30,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://radiomars.ice.infomaniak.ch/radiomars-128.mp3": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Radio Manarat",
+  "streamUrl": "https://listen.radioking.com/radio/252934/stream/297385",
+  "website": "",
+  "logo": "",
+  "bitrate": 192,
+  "codec": "MP3",
+  "language": "arabic",
+  "country": "Morocco",
+  "category": "دينية",
+  "order": 31,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://listen.radioking.com/radio/252934/stream/297385": 192
+  },
+  "mirrorBitrates": []
+ }
+]
